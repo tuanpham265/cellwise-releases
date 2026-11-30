@@ -1,0 +1,149 @@
+CELLWISE END USER LICENSE AGREEMENT
+
+Last updated: November 29, 2026
+
+Copyright (c) 2026 The Cellwise authors. All rights reserved.
+
+This End User License Agreement (the "Agreement") is between you and the Cellwise
+authors (the "Licensor", "we" or "us"). It covers the Cellwise software, its
+installer, its updates and the documents and sample files that come with it (together,
+the "Software").
+
+Please read it before you install or use the Software. By clicking "I Agree", or by
+installing or using the Software, you accept this Agreement. If you do not accept it,
+do not install or use the Software. If you accept it for a company or another
+organization, you confirm that you may do so for them, and "you" means them as well.
+
+
+1. LICENSE
+
+1.1 We give you a personal, non-exclusive, non-transferable and revocable license to
+install and use the Software, free of charge, on computers that you own or control, for
+personal or business purposes.
+
+1.2 The Software is licensed, not sold. We keep all rights that this Agreement does not
+give you in so many words.
+
+
+2. WHAT YOU MAY NOT DO
+
+Unless the law allows it in spite of this Agreement, you may not:
+
+(a) copy the Software, except to install it as section 1 allows and to keep one backup
+    copy;
+(b) sell, rent, lease, lend, sublicense or otherwise distribute the Software, or put it
+    on a server for others to use. You may share a link to the place where we publish it;
+(c) change, translate or make works based on the Software;
+(d) reverse engineer, decompile or disassemble the Software;
+(e) remove or change any copyright, trademark or other notice in the Software;
+(f) use the Software to break any law or to harm other people's rights.
+
+
+3. THIRD-PARTY SOFTWARE
+
+The Software includes open-source software made by others. That software is under its
+own licenses, listed with their texts in the file THIRD_PARTY_NOTICES.txt that comes
+with the Software, in its installation folder. Those licenses, not this Agreement,
+govern that software. Nothing in this Agreement limits the rights those licenses give
+you.
+
+
+4. YOUR FILES AND YOUR DATA
+
+4.1 Your workbooks, files and data stay yours. We claim no rights in them.
+
+4.2 The Software works on your computer. It does not send your files or their contents
+to us.
+
+4.3 Some features connect to the internet, and only when they are used: checking for
+and downloading updates (this contacts GitHub, where updates are published; you can turn
+automatic checks off in Help > About Cellwise), and loading data, links or pictures from
+web addresses that you or your files give it. Those services have their own terms and
+privacy rules.
+
+4.4 You are responsible for keeping backup copies of your files.
+
+
+5. UPDATES
+
+We may offer updates, but we do not have to. An update may add, change or remove
+features. This Agreement covers updates unless an update comes with terms of its own.
+
+
+6. FREE OF CHARGE
+
+The Software is free.
+
+
+7. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT
+WARRANTY OF ANY KIND. TO THE FULLEST EXTENT THE LAW ALLOWS, WE DISCLAIM ALL WARRANTIES,
+WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT AND ACCURACY.
+
+IN PARTICULAR, WE DO NOT PROMISE THAT THE SOFTWARE WILL BE FREE OF ERRORS, THAT ITS
+CALCULATIONS, FUNCTIONS, QUERIES, CHARTS OR DATA QUALITY CHECKS WILL GIVE CORRECT OR
+COMPLETE RESULTS, THAT IT WILL OPEN OR SAVE EVERY FILE CORRECTLY, OR THAT IT WILL GIVE THE
+SAME RESULTS AS OTHER SPREADSHEET SOFTWARE. YOU ARE RESPONSIBLE FOR CHECKING ANY RESULT
+BEFORE YOU RELY ON IT. DO NOT USE THE SOFTWARE WHERE AN ERROR COULD CAUSE DEATH, INJURY
+OR SERIOUS HARM TO PEOPLE, PROPERTY OR THE ENVIRONMENT.
+
+Some places do not allow some of these exclusions. There, they apply as far as the law
+allows.
+
+
+8. LIMITATION OF LIABILITY
+
+TO THE FULLEST EXTENT THE LAW ALLOWS:
+
+(a) WE ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR
+    PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, BUSINESS OR GOODWILL,
+    ARISING FROM OR RELATED TO THIS AGREEMENT OR THE SOFTWARE, EVEN IF WE WERE TOLD THEY
+    MIGHT HAPPEN; AND
+
+(b) OUR TOTAL LIABILITY FOR ALL CLAIMS ARISING FROM OR RELATED TO THIS AGREEMENT OR THE
+    SOFTWARE IS LIMITED TO FIFTY US DOLLARS (US$50).
+
+These limits apply whatever the legal theory of the claim, whether contract, tort
+(including negligence) or anything else.
+
+
+9. ENDING THIS AGREEMENT
+
+This Agreement lasts until it ends. It ends at once, without notice, if you break any of
+its terms. You may end it at any time by removing the Software. When it ends, you must
+stop using the Software and remove it. Sections 3, 4, 7, 8, 10 and 11 still apply after
+this Agreement ends.
+
+
+10. EXPORT
+
+You must follow the export control and sanctions laws that apply to the Software and to
+you. You may not use or send the Software where those laws do not allow it.
+
+
+11. GENERAL
+
+11.1 Governing law. This Agreement is governed by the laws of the state in the United
+States in which the Licensor resides, and by the federal laws of the United States that
+apply there, without regard to conflict of law rules. The United Nations Convention on
+Contracts for the International Sale of Goods does not apply.
+
+11.2 Courts. Any dispute arising from this Agreement or the Software will be decided by
+the state or federal courts for the place in the United States where the Licensor
+resides, and you agree that those courts may hear it. This does not take away any right
+that the consumer protection laws of the place where you live give you.
+
+11.3 Whole agreement. This Agreement is the whole agreement between you and us about the
+Software. It replaces any earlier understanding about it.
+
+11.4 Severability. If a court finds part of this Agreement cannot be enforced, that part
+will be enforced as far as possible and the rest of the Agreement stays in force.
+
+11.5 No waiver. If we do not enforce a term at once, we may still enforce it later.
+
+11.6 Transfer. You may not transfer this Agreement to anyone else. We may transfer it.
+
+11.7 Changes. We may change this Agreement for later versions or updates of the Software.
+The version that comes with the Software you install is the one that applies to it.
